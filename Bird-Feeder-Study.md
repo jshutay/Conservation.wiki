@@ -32,7 +32,7 @@ For the study period, the bird feeders were filled at various times of the day a
 
 A calibration curve was created in order to convert the consumption in centimeters to weight in grams.  Calibration curves using ordinary least squares regression have been used in prior research to determine consumption in weight (van Dijk, Meissner, & Klaassen, 2014).  Figure 1 features the calibration curve that was computed for this study.
 
-![](CalibrationCurve.png) 
+
 Figure 1. Calibration curve using ordinary least squares regression.
 
 Finally, since the location of the feeders was not constant (one location had more cover and was less conspicuous than the other), the feeders were rotated each time a measurement was taken to balance out any potential effects of the location on the dependent variable.  It should be noted that having two different locations with rotations of the feeders likely added noise in terms of increased variability to the study, which reduces the statistical power of the study.  
