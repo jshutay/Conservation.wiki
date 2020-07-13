@@ -55,22 +55,16 @@ The descriptive statistics provided in Table 1 indicate that the mean rate of co
 
 Table 1
 _Descriptive Statistics: Bird Feeder Rate of Consumption (in grams) by Color and Cover_
-
-Feeder	n	M	SD	Skewness	Kurtosis
-Green	16	343.04	128.79	0.246	-0.281
-     Less cover	8	376.59	163.44	-0.298	-0.897
-     More cover	8	309.49	79.11	-0.270	-1.608
-Yellow	16	329.82	147.89	0.664	-0.300
-     Less cover	8	408.57	150.06	0.164	-0.620
-     More cover	8	251.06	100.87	0.903	0.131
-
+![](https://github.com/jshutay/Conservation/blob/master/Table.png)
 
 In addition to average consumption rates by color, descriptive statistics were computed based on color and cover.  Figure 2 displays the graphical results comparing the mean rate of consumption by feeder color and cover, which shows a trend for a preference for feeders with less coverage, particularly if the color of the feeder is yellow.  These results are purely descriptive and exploratory in nature, and therefore require further research to confirm a significant effect of cover in the overall population.   
  
+![](https://github.com/jshutay/Conservation/blob/master/Interaction.png)
 Figure 2. Effect of cover on rate of consumption (in grams) by feeder color.
 
 With regard to normality, the Shapiro-Wilk results indicated that the distribution was normal for both the green feeder, p = .910, and the yellow feeder, p = .319. A visual depiction of the distributions is provided in Figure 3. As can be seen in Figure 3, the distributions are relatively normal with no heavy skews or outliers.  The skewness and kurtosis values there were presented in Table 2 also support the normality of the data given that the skewness and kurtosis values were within  2.0 for both distributions. Finally, Levene’s homogeneity of variance test indicated that no significant differences were found between the feeders, F(1,30) = 0.644, p = .429. 
  
+![](https://github.com/jshutay/Conservation/blob/master/Box%20Plot.png)
 Figure 3. Boxplots depicting consumption rates (in grams) by feeder color.
 
 The data analysis results from this study indicate that the research hypothesis was not supported given that no significant difference was found between the rate of consumption in grams at the green feeder and the rate of consumption in grams at the yellow feeder, t(30) = 0.27, p = .789.  
@@ -117,11 +111,11 @@ The first and second questions stem from the fact that the birds in this study t
  
 # Appendix A
 
- 
+![](https://github.com/jshutay/Conservation/blob/master/Exhibit%20A.png) 
 Figure 4. Bird seed used for the research study.
 
  
 # Appendix B
  
-
+![](https://github.com/jshutay/Conservation/blob/master/ExhibitBCD.png)
 Figure 5. Exhibit A shows the color of the yellow feeder and the setting of one location.  Exhibit B shows the color of the green feeder and the setting of the second location.  Exhibit C shows the distance of the feeders from housing. 
