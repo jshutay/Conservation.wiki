@@ -88,7 +88,7 @@ While there are benefits to both humans and wild birds associated with backyard 
 
 This research study was not without limitations. The most significant limitations included the small sample size, the lack of continuous and consistent measurements (e.g., inability to measure every 30 minutes), and the inability to measure potential impacts of other animals on the consumption of seed at the feeders. Therefore, future research studies on this topic should attempt to replicate this study while controlling for these confounding factors.  
 
-## ### Emergent Questions
+### Emergent Questions
 
 As a result of this study, three research questions emerged, which should be addressed via future research.  The emergent research questions are listed below.
 
