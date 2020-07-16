@@ -28,4 +28,5 @@ As a means to help mitigate these conflicts in Illinois, the Illinois Department
 
 # Appendix
 
+![](https://github.com/jshutay/Conservation/blob/master/HWC_DT.png)
 Figure 1. Decision tree generated from secondary analysis of van de Water  & Matteson (2018) research data with tolerance of elephant coexistence as the dependent variable. These results are purely exploratory and would need to be validated via an independent study.
