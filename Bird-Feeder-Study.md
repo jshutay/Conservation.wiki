@@ -18,7 +18,7 @@ The purpose of this research study was to examine wild bird preferences in Homer
 
 ## Research Question
 
-The research question for this study asks, “Do wild birds in Homer Glen, IL prefer green backyard bird feeders over yellow backyard bird feeders?”  The research hypothesis for this study predicts that wild birds in Homer Glen, IL will prefer green backyard bird feeders over yellow backyard bird feeders (green > yellow). Conversely, the complementary null hypothesis assumes that wild birds in Homer Glen, IL will not prefer green backyard bird feeders over yellow backyard bird feeders (green <= yellow).
+The research question for this study asks, “Do wild birds in Homer Glen, IL prefer green backyard bird feeders over yellow backyard bird feeders?”  The research hypothesis for this study predicts that wild birds in Homer Glen, IL will prefer green backyard bird feeders over yellow backyard bird feeders (&#x1F7E2;green > &#x1F7E1;yellow). Conversely, the complementary null hypothesis assumes that wild birds in Homer Glen, IL will not prefer green backyard bird feeders over yellow backyard bird feeders (green <= yellow).
 
 ## Method
 
