@@ -62,7 +62,7 @@ In addition to average consumption rates by color, descriptive statistics were c
 ![](https://github.com/jshutay/Conservation/blob/master/Interaction.png)
 Figure 2. Effect of cover on rate of consumption (in grams) by feeder color.
 
-With regard to normality, the Shapiro-Wilk results indicated that the distribution was normal for both the green feeder, p = .910, and the yellow feeder, p = .319. A visual depiction of the distributions is provided in Figure 3. As can be seen in Figure 3, the distributions are relatively normal with no heavy skews or outliers.  The skewness and kurtosis values there were presented in Table 2 also support the normality of the data given that the skewness and kurtosis values were within &plusmn 2.0 for both distributions. Finally, Levene’s homogeneity of variance test indicated that no significant differences were found between the feeders, F(1,30) = 0.644, p = .429. 
+With regard to normality, the Shapiro-Wilk results indicated that the distribution was normal for both the green feeder, p = .910, and the yellow feeder, p = .319. A visual depiction of the distributions is provided in Figure 3. As can be seen in Figure 3, the distributions are relatively normal with no heavy skews or outliers.  The skewness and kurtosis values there were presented in Table 2 also support the normality of the data given that the skewness and kurtosis values were within &plusmn; 2.0 for both distributions. Finally, Levene’s homogeneity of variance test indicated that no significant differences were found between the feeders, F(1,30) = 0.644, p = .429. 
  
 ![](https://github.com/jshutay/Conservation/blob/master/Box%20Plot.png)
 Figure 3. Boxplots depicting consumption rates (in grams) by feeder color.
